@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoGroup | detailing</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.4.0/swiper-bundle.css" integrity="sha512-QXRysQK5tgYY2qMOj7/iOCpxQsoL9qNQPskY7f+tfGFBkdyix5XtGie2RYCfNy6iZSBLsDyrMTD5rHgM14QsSw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./assets/css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header__inner">
+            <picture>
+                <source media="(min-width: 1199px)" srcset="./assets/img/icons/header-logo-desk.svg">
+                <img src="./assets/img/icons/header-logo-mob.svg" alt="AutoGroup | detailing logo" class="header__logo-img">
+            </picture>
+
+            <div class="header__right">
+                <nav class="header__nav" id="nav" aria-label="Головне меню">
+                    <a href="#services" class="header__link">Послуги</a>
+                    <a href="#projects" class="header__link">Проєкти</a>
+                    <a href="./about.html" class="header__link">Про нас</a>
+                    <a href="#contacts" class="header__link">Контакти</a>
+                </nav>
+
+                <a href="tel:+380480000000" class="header__phone" target="_blank">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_1_1542)">
+                            <path d="M3.50078 0C1.99998 0 0 2 0 3.5C0 5.43312 2 9 4 11C4.216 11.2152 4.784 11.7848 5 12C7 14 10.5664 16 12.4992 16C14 16 16 14 16 12.5C16 11 14 9 12.4992 9C12 9 10.1904 10.0344 10 10C8.4064 9.71232 6.3328 7.58848 6 6C5.9536 5.77824 7 4 7 3.5C7 2 4.99998 0 3.50078 0Z" fill="currentColor"/>
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_1_1542">
+                                <rect width="16" height="16" fill="white"/>
+                            </clipPath>
+                        </defs>
+                    </svg>
+                    +38 (048) 000-00-00
+                </a>
+            </div>
+
+            <button class="header__burger" type="button" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        
+        <!-- Hero -->
+        <section class="hero main-screen">
+            <picture>
+                <source media="(min-width: 767px)" srcset="./assets/img/hero-bg.jpg">
+                <img src="./assets/img/hero-bg-mob.png" alt="Hero banner" class="bg">
+            </picture>
+            <div class="hero__inner">
+                <div class="hero__up">
+                    <div class="hero__suptitle">
+                        Догляд, захист і відновлення вашего авто в одесі
+                    </div>
+                    <div class="hero__socials">
+                        <p>Ми в соцмережах:</p>
+                        <div class="hero__socials-items">
+                            <div class="hero__socials-item">
+                                <a href="https://www.instagram.com/" class="hero__socials-link" target="_blank">
+                                    <img src="./assets/img/icons/instagram-social.svg" alt="Instagram">
+                                </a>
+                            </div>
+                            <div class="hero__socials-item">
+                                <a href="https://www.facebook.com/" class="hero__socials-link" target="_blank">
+                                    <img src="./assets/img/icons/facebook-social.svg" alt="Facebook">
+                                </a>
+                            </div>
+                            <div class="hero__socials-item">
+                                <a href="https://www.tiktok.com/" class="hero__socials-link" target="_blank">
+                                    <img src="./assets/img/icons/tiktok-social.svg" alt="Tik Tok">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero__content">
+                    <h1 class="title">Досконалість у кожній деталі<span>.</span></h1>
+                    <div class="hero__btns">
+                        <a href="#contacts" class="accent-btn">
+                            Записатися
+                            <svg width="15" height="13" viewBox="0 0 15 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13.6661 12.6943C13.929 12.6943 14.1422 12.4811 14.1422 12.2182L14.1422 2.86102e-06L0.427305 3.39914e-06C0.191305 3.4084e-06 -9.19193e-06 0.191318 -9.18043e-06 0.427317C-9.16894e-06 0.663316 0.191305 0.854632 0.427304 0.854632L12.5168 0.854631L0.372829 11.7553C0.173747 11.934 0.173747 12.2459 0.37283 12.4246C0.543725 12.578 0.802743 12.578 0.973638 12.4246L13.19 1.45895L13.19 12.2182C13.19 12.4811 13.4032 12.6943 13.6661 12.6943Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#contacts" class="default-btn">Отримати консультацію</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services -->
+        <section class="service" id="services">
+            <div class="service__inner">
+                <div class="suptitle">01 / Послуги</div>
+                <div class="service__up">
+                    <img class="detailing" src="./assets/img/icons/detailing.svg" alt="Detailing" loading="lazy">
+                    <h2 class="second-title">Все для вашого авто</h2>
+                </div>
+                <div class="service__grid">
+                    <div class="service__item">
+                        <img class="rotate" src="./assets/img/services/service-1.jpg" alt="Оклейка та захист" loading="lazy">
+                        <div class="service__shade"></div>
+                        <div class="service__content">
+                            <h3>Оклейка та захист</h3>
+                            <a href="#">
+                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.6662 14.1422C13.9291 14.1422 14.1422 13.9291 14.1422 13.6662L14.1422 5.24521e-05L0.476104 5.30495e-05C0.213188 5.30609e-05 5.18432e-05 0.213189 5.18547e-05 0.476105C5.18662e-05 0.739023 0.213188 0.952159 0.476104 0.952159L12.5169 0.952158L0.336673 13.1324C0.150763 13.3183 0.150763 13.6197 0.336674 13.8056C0.522584 13.9915 0.824005 13.9915 1.00992 13.8056L13.1901 1.6254L13.1901 13.6662C13.1901 13.9291 13.4032 14.1422 13.6662 14.1422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service__item">
+                        <img class="rotate" src="./assets/img/services/service-2.jpg" alt="Полірування авто" loading="lazy">
+                        <div class="service__shade"></div>
+                        <div class="service__content">
+                            <h3>Полірування авто</h3>
+                            <a href="#">
+                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.6662 14.1422C13.9291 14.1422 14.1422 13.9291 14.1422 13.6662L14.1422 5.24521e-05L0.476104 5.30495e-05C0.213188 5.30609e-05 5.18432e-05 0.213189 5.18547e-05 0.476105C5.18662e-05 0.739023 0.213188 0.952159 0.476104 0.952159L12.5169 0.952158L0.336673 13.1324C0.150763 13.3183 0.150763 13.6197 0.336674 13.8056C0.522584 13.9915 0.824005 13.9915 1.00992 13.8056L13.1901 1.6254L13.1901 13.6662C13.1901 13.9291 13.4032 14.1422 13.6662 14.1422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service__item">
+                        <img class="rotate" src="./assets/img/services/service-3.jpg" alt="Кераміка авто" loading="lazy">
+                        <div class="service__shade"></div>
+                        <div class="service__content">
+                            <h3>Кераміка авто</h3>
+                            <a href="#">
+                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.6662 14.1422C13.9291 14.1422 14.1422 13.9291 14.1422 13.6662L14.1422 5.24521e-05L0.476104 5.30495e-05C0.213188 5.30609e-05 5.18432e-05 0.213189 5.18547e-05 0.476105C5.18662e-05 0.739023 0.213188 0.952159 0.476104 0.952159L12.5169 0.952158L0.336673 13.1324C0.150763 13.3183 0.150763 13.6197 0.336674 13.8056C0.522584 13.9915 0.824005 13.9915 1.00992 13.8056L13.1901 1.6254L13.1901 13.6662C13.1901 13.9291 13.4032 14.1422 13.6662 14.1422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service__item">
+                        <img src="./assets/img/services/service-4.jpg" alt="Тонування та бронювання скла" loading="lazy">
+                        <div class="service__shade"></div>
+                        <div class="service__content" >
+                            <h3>Тонування та бронювання скла</h3>
+                            <a href="#">
+                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.6662 14.1422C13.9291 14.1422 14.1422 13.9291 14.1422 13.6662L14.1422 5.24521e-05L0.476104 5.30495e-05C0.213188 5.30609e-05 5.18432e-05 0.213189 5.18547e-05 0.476105C5.18662e-05 0.739023 0.213188 0.952159 0.476104 0.952159L12.5169 0.952158L0.336673 13.1324C0.150763 13.3183 0.150763 13.6197 0.336674 13.8056C0.522584 13.9915 0.824005 13.9915 1.00992 13.8056L13.1901 1.6254L13.1901 13.6662C13.1901 13.9291 13.4032 14.1422 13.6662 14.1422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service__item">
+                        <img src="./assets/img/services/service-5.jpg" alt="Хімчистка та відновлення салону" loading="lazy">
+                        <div class="service__shade"></div>
+                        <div class="service__content">
+                            <h3>Хімчистка та відновлення салону</h3>
+                            <a href="#">
+                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.6662 14.1422C13.9291 14.1422 14.1422 13.9291 14.1422 13.6662L14.1422 5.24521e-05L0.476104 5.30495e-05C0.213188 5.30609e-05 5.18432e-05 0.213189 5.18547e-05 0.476105C5.18662e-05 0.739023 0.213188 0.952159 0.476104 0.952159L12.5169 0.952158L0.336673 13.1324C0.150763 13.3183 0.150763 13.6197 0.336674 13.8056C0.522584 13.9915 0.824005 13.9915 1.00992 13.8056L13.1901 1.6254L13.1901 13.6662C13.1901 13.9291 13.4032 14.1422 13.6662 14.1422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="service__item">
+                        <img class="rotate" src="./assets/img/services/service-6.jpg" alt="Шумоізоляція Салону" loading="lazy">
+                        <div class="service__shade"></div>
+                        <div class="service__content">
+                            <h3>Шумоізоляція Салону</h3>
+                            <a href="#">
+                                <svg width="15" height="15" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13.6662 14.1422C13.9291 14.1422 14.1422 13.9291 14.1422 13.6662L14.1422 5.24521e-05L0.476104 5.30495e-05C0.213188 5.30609e-05 5.18432e-05 0.213189 5.18547e-05 0.476105C5.18662e-05 0.739023 0.213188 0.952159 0.476104 0.952159L12.5169 0.952158L0.336673 13.1324C0.150763 13.3183 0.150763 13.6197 0.336674 13.8056C0.522584 13.9915 0.824005 13.9915 1.00992 13.8056L13.1901 1.6254L13.1901 13.6662C13.1901 13.9291 13.4032 14.1422 13.6662 14.1422Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About us -->
+        <section class="about-us">
+            <picture>
+                <source media="(min-width: 767px)" srcset="./assets/img/about-us-bg.png">
+                <img src="./assets/img/about-us-bg-mob.png" class="bg" loading="lazy">
+            </picture>
+            <img class="bg-letter" src="./assets/img/icons/logo-vector.png" loading="lazy">
+            <div class="about-us__inner">
+                <div class="about-us__content">
+                    <div class="suptitle">02 / Про нас</div>
+                    <div class="about-us__body">
+                        <div class="about-us__right">
+                            <h2 class="second-title">
+                                Точність у роботі Впевненість у результаті<span>.</span>
+                            </h2>
+                            <div class="about-us__stats">
+                                <div class="about-us__item">
+                                    <div class="about-us__item-num" data-count="19">
+                                        19
+                                    </div>
+                                    <div class="about-us__item-desc">
+                                        років на ринку
+                                    </div>
+                                </div>
+                                <div class="about-us__item">
+                                    <div class="about-us__item-num" data-count="1500" data-suffix="+">
+                                        1500+
+                                    </div>
+                                    <div class="about-us__item-desc">
+                                        автівок на рік
+                                    </div>
+                                </div>
+                                <div class="about-us__item">
+                                    <div class="about-us__item-num" data-count="100" data-suffix="%">
+                                        100%
+                                    </div>
+                                    <div class="about-us__item-desc">
+                                        гарантія якості
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="desc-line">
+                            Ми створили простір, де авто отримує персональну турботу найвищого рівня: від професійного детейлінгу 
+                            та захисту кузова до тюнінгу, шумоізоляції й технічного сервісу.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="projects" id="projects">
+            <div class="projects__inner">
+                <div class="suptitle">03 / ПРОЕКТИ</div>
+                <div class="projects__up">
+                    <h2 class="second-title">Перевтілення в деталях</h2>
+                    <img class="detailing" src="./assets/img/icons/detailing.svg" alt="Detailing" loading="lazy">
+                </div>
+                <div class="projects__slider swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide projects__slide" 
+                            data-title="Обклеювання"
+                            data-desc="Lorem Ipsum - это текст-&quot;рыба&quot;, часто используемый в печати и веб-дизайне. 
+                            Lorem Ipsum является стандартной &quot;рыбой&quot; для текстов на латинице с начала XVI века. 
+                            В то время некий безымянный печатник создал большую коллекцию"
+                        >
+                            <div class="projects__grid">
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-1.jpg" alt="Обклеювання авто: загальний вигляд" loading="lazy">
+                                </div>
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-2.jpg" alt="Обклеювання авто: деталь кузова" loading="lazy">
+                                </div>
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-3.jpg" alt="Обклеювання авто: результат роботи" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide projects__slide" 
+                            data-title="Полірування"
+                            data-desc="Lorem Ipsum - это текст-&quot;рыба&quot;, часто используемый в печати и веб-дизайне. 
+                            Lorem Ipsum является стандартной &quot;рыбой&quot; для текстов на латинице с начала XVI века. 
+                            В то время некий безымянный печатник создал большую коллекцию"
+                        >
+                            <div class="projects__grid">
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/services/service-2.jpg" alt="Полірування авто: загальний вигляд" loading="lazy">
+                                </div>
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-2.jpg" alt="Полірування авто: деталь кузова" loading="lazy">
+                                </div>
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-3.jpg" alt="Полірування авто: результат роботи" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide projects__slide" 
+                            data-title="Кераміка авто"
+                            data-desc="Lorem Ipsum - это текст-&quot;рыба&quot;, часто используемый в печати и веб-дизайне. 
+                            Lorem Ipsum является стандартной &quot;рыбой&quot; для текстов на латинице с начала XVI века."
+                        >
+                            <div class="projects__grid">
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/services/service-3.jpg" alt="Кераміка авто: загальний вигляд" loading="lazy">
+                                </div>
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-2.jpg" alt="Кераміка авто: деталь кузова" loading="lazy">
+                                </div>
+                                <div class="projects__grid-item">
+                                    <img src="./assets/img/projects/projects1-3.jpg" alt="Кераміка авто: результат роботи" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="projects__footer">
+                    <div class="projects__info"></div>
+
+                    <div class="projects__controls">
+                        <a href="#services" class="btn-outline">
+                            Дивитися всі кейси
+                            <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.9874 28.9875C18.1897 29.1898 18.5176 29.1898 18.7199 28.9875L29.2339 18.4735L18.7199 
+                                7.95948C18.5176 7.7572 18.1897 7.7572 17.9874 7.95948C17.7851 8.16175 17.7851 8.48971 17.9874 8.69198L27.251 
+                                17.9555L8.50931 17.9555C8.22325 17.9555 7.99135 18.1874 7.99135 18.4735C7.99135 18.7596 8.22325 18.9915 
+                                8.50931 18.9915L27.251 18.9915L17.9874 28.255C17.7851 28.4573 17.7851 28.7852 
+                                17.9874 28.9875Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <div class="projects__nav">
+                            <button class="project__arrow projects__prev" type="button" aria-label="Назад">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M11.2465 21.1796C11.0442 21.3819 10.7163 21.3819 10.514 21.1796L-1.68104e-05 10.6656L10.514 0.151616C10.7163 -0.0506589 11.0442 -0.0506589 11.2465 0.151616C11.4488 0.353892 11.4488 0.681845 11.2465 0.884119L1.98295 10.1477L20.7246 10.1477C21.0107 10.1477 21.2426 10.3796 21.2426 10.6656C21.2426 10.9517 21.0107 11.1836 20.7246 11.1836L1.98295 11.1836L11.2465 20.4471C11.4488 20.6494 11.4488 20.9774 11.2465 21.1796Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </button>
+                            <button class="project__arrow projects__next" type="button" aria-label="Вперед">
+                                <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9.99605 21.1796C10.1983 21.3819 10.5263 21.3819 10.7286 21.1796L21.2426 10.6656L10.7286 0.151616C10.5263 -0.0506589 10.1983 -0.0506589 9.99605 0.151616C9.79378 0.353892 9.79378 0.681845 9.99605 0.88412L19.2596 10.1477L0.517953 10.1477C0.231892 10.1477 -5.30364e-06 10.3796 -5.11094e-06 10.6656C-4.8234e-06 10.9517 0.231894 11.1836 0.517954 11.1836L19.2596 11.1836L9.99605 20.4471C9.79378 20.6494 9.79378 20.9774 9.99605 21.1796Z" fill-rule="evenodd" clip-rule="evenodd" fill="currentColor"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact us -->
+        <section class="contact-us" id="contacts">
+            <img class="bg-letter" src="./assets/img/icons/logo-vector.png" loading="lazy">
+            <div class="contact-us__inner">
+                <div class="contact-us__content">
+                    <div class="suptitle">04 / зв'язатися з нами</div>
+                    <h2 class="second-title">Зробіть перший крок до оновлення авто</h2>
+                    <form class="form" novalidate>
+                        <div class="form__field">
+                            <input type="text" name="name" placeholder="Ваше ім’я" autocomplete="name">
+                            <span class="form__error" aria-live="polite"></span>
+                        </div>
+                        <div class="form__field">
+                            <input type="tel" name="phone" placeholder="+38 (0XX) XXX-XX-XX" autocomplete="tel">
+                            <span class="form__error" aria-live="polite"></span>
+                        </div>
+                        <button class="accent-btn" type="submit">Надіслати</button>
+                    </form>
+                    <div class="form-success" hidden>
+                        Дякуємо! Вашу заявку надіслано, ми зв’яжемося з вами найближчим часом.
+                    </div>
+                    <div class="contact-us__note">Натискаючи кнопку «Надіслати» я підтверджую своє ознайомлення з порядком обробки 
+                        персональних даних з боку AUTOGROUP і даю вільну та усвідомлену згоду на їхню обробку.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <picture>
+                <source media="(min-width: 1023px)" srcset="./assets/img/cta-bg-desc.png">
+                <img class="bg" src="./assets/img/cta-bg-mob.png" loading="lazy">
+            </picture>
+            
+            <div class="cta__inner">
+                <div class="cta__visual" aria-hidden="true">
+                    <img class="cta__icon" src="./assets/img/icons/instagram.svg" alt="Instagram" loading="lazy">
+                    <img class="cta__letter" src="./assets/img/icons/cta-letter.svg" alt="CTA letter" loading="lazy">
+                </div>
+
+                <div class="cta__content">
+                    <img src="./assets/img/icons/logo-light.svg" alt="AUTOGROUP" class="cta__logo-img">
+
+                    <h2 class="cta__title">Підписуйся та першим отримуй доступ до новинок</h2>
+
+                    <a href="https://instagram.com/" class="default-btn" target="_blank">
+                        <img src="./assets/img/icons/instagram.svg" alt="Instagram" width="28" height="28">
+                        Підписатися
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <img src="./assets/img/icons/logo-light.svg" alt="AUTOGROUP logo" class="footer__logo-img">
+
+                    <ul class="footer__contacts">
+                        <li>
+                            <a href="tel:+380480000000" class="footer__contact" target="_blank">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_1_882)">
+                                        <path d="M3.50078 0C1.99998 0 0 2 0 3.5C0 5.43312 2 9 4 11C4.216 11.2152 4.784 11.7848 5 12C7 14 10.5664 16 12.4992 16C14 16 16 14 16 12.5C16 11 14 9 12.4992 9C12 9 10.1904 10.0344 10 10C8.4064 9.71232 6.3328 7.58848 6 6C5.9536 5.77824 7 4 7 3.5C7 2 4.99998 0 3.50078 0Z" fill="currentColor"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_1_882">
+                                            <rect width="16" height="16" fill="white"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                +38 (048) 000-00-00
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://maps.app.goo.gl/NnP9e5bq47JbJhjc9" class="footer__contact" target="_blank">
+                                <svg width="12" height="16" viewBox="0 0 12 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_1_885)">
+                                        <path d="M2.48621 1.18045C1.6727 1.78359 0.958814 2.68829 0.545768 3.62895C0.0456629 4.76632 -0.12652 6.04949 0.0949965 7.28172C0.491598 9.49156 3.34035 13.363 4.83873 15.0626C5.01672 15.2643 5.5352 15.9124 5.74995 15.9733C6.17847 16.0951 6.32357 15.7736 6.60313 15.5479C8.52229 13.369 11.8586 9.47059 11.994 6.45191C12.0646 4.86119 11.5084 3.29143 10.5043 2.09115C8.35204 -0.244508 5.06799 -0.731811 2.48621 1.18045Z" fill="currentColor"/>
+                                        <path d="M6.21795 2.00124C3.63455 1.93337 1.28489 4.65739 2.20271 7.41078C3.12339 10.1713 7.05786 10.9979 9.09588 8.5403C11.2365 5.95912 9.29351 2.08228 6.21795 2.00124Z" fill="#0A0A0A"/>
+                                        <path d="M6.26445 4.01152C4.50557 3.83538 3.40016 5.71514 4.34752 7.13241C5.14928 8.33198 7.01027 8.28049 7.73034 7.0222C8.46639 5.73591 7.60248 4.14521 6.26445 4.01152Z" fill="currentColor"/>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_1_885">
+                                            <rect width="12" height="16" fill="white" transform="matrix(-1 0 0 1 12 0)"/>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                                м. Одеса, вул. Інглезі 15Ж
+                            </a>
+                        </li>
+                    </ul>
+
+                    <div class="footer__socials">
+                        <a href="https://instagram.com/" class="footer__social" aria-label="Instagram" target="_blank" rel="noopener">
+                            <img src="./assets/img/icons/instagram-social.svg" alt="Instagram">
+                        </a>
+                        <a href="https://facebook.com/" class="footer__social" aria-label="Facebook" target="_blank" rel="noopener">
+                            <img src="./assets/img/icons/facebook-social.svg" alt="Facebook">
+                        </a>
+                        <a href="https://tiktok.com/" class="footer__social" aria-label="TikTok" target="_blank" rel="noopener">
+                            <img src="./assets/img/icons/tiktok-social.svg" alt="TikTok">
+                        </a>
+                    </div>
+                </div>
+
+                <nav class="footer__nav" aria-label="Меню в підвалі">
+                    <div class="footer__col footer__col--services">
+                        <a href="#services" class="footer__heading">Послуги</a>
+                        <ul class="footer__sublist">
+                            <li><a href="#">Оклейка та захист</a></li>
+                            <li><a href="#">Полірування</a></li>
+                            <li><a href="#">Кераміка авто</a></li>
+                            <li><a href="#">Тонування та бронювання</a></li>
+                            <li><a href="#">Хімчистка та відновлення</a></li>
+                            <li><a href="#">Шумоізоляція</a></li>
+                        </ul>
+                    </div>
+                    <a href="#projects" class="footer__heading">Проєкти</a>
+                    <a href="./about.html" class="footer__heading">Про нас</a>
+                    <a href="#contacts" class="footer__heading">Контакти</a>
+                </nav>
+            </div>
+
+            <div class="footer__bottom">
+                <a href="/privacy" class="footer__policy">Політика Конфіденційності</a>
+                <span class="footer__copy">2026. Всі права захищені</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/14.4.0/swiper-bundle.min.js" integrity="sha512-T4fFflsCi7jz4rc6bRTyxJA9T3/1D8xDHieNR7Sr32ap9rFUxvjAgRj3vgoZZBGl6+Dq71Pn1ls1KZb9mtDfZg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="./assets/js/main.js"></script>
+</body>
+</html>
